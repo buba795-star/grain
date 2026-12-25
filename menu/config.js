@@ -2,7 +2,7 @@
    Меняйте только текст внутри кавычек. */
 window.CONFIG = {
   // Ссылка на Google Таблицу в формате CSV (см. Инструкцию). Пока пусто — меню берётся из menu.js
-  sheetUrl: '',
+  sheetUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQuIUR42Bdu-n9mtDi_baO-J-qfEp7ENv88DUUTuKLRx3Ir6pzeeur8LH5PP_CtMyu0_qe4lddXGRf_/pub?output=csv',
 
   // Адрес готового меню: из него делается QR-код на табличке
   url: 'https://buba795-star.github.io/grain/menu/',
