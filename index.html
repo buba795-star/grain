@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grain — specialty-кав’ярня у Дніпрі</title>
+<meta name="description" content="Grain — кав’ярня у Дніпрі зі свіжообсмаженим зерном, домашньою випічкою та затишною залою. Забронюйте столик онлайн.">
+<meta name="theme-color" content="#2B1D16">
+<meta property="og:title" content="Grain — specialty-кав’ярня у Дніпрі">
+<meta property="og:description" content="Свіже зерно, домашня випічка, затишна зала. Демонстраційний проєкт.">
+<meta property="og:image" content="img/g1.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти до вмісту</a>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" aria-label="Grain — на початок">GRAIN</a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#about">Про нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#process">Зерно</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#reviews">Відгуки</a>
+      <a href="#contacts">Контакти</a>
+      <a class="btn btn--sm" href="#booking">Забронювати</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="eyebrow">Specialty-кав’ярня у Дніпрі</p>
+      <h1>Кава, в якій <em>чути зерно</em></h1>
+      <p class="lead">Обсмажуємо невеликими партіями, варимо з увагою та печемо круасани щоранку. Заходьте на пів години або залишайтесь на весь день.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#booking">Забронювати столик</a>
+        <a class="btn btn--light" href="#menu">Дивитись меню</a>
+      </div>
+      <p class="status" id="status"><span class="status__dot"></span><span id="statusText">Щодня 08:00–21:00</span></p>
+    </div>
+    <div class="hero__media"><img src="img/hero.webp" alt="Бариста наливає молоко в чашку, створюючи лате-арт" fetchpriority="high"></div>
+  </section>
+
+  <ul class="perks" aria-label="Переваги">
+    <li><b>Власне обсмаження</b><span>Свіжа партія щотижня</span></li>
+    <li><b>Випічка з печі</b><span>Круасани щоранку з 08:00</span></li>
+    <li><b>Місце для роботи</b><span>Wi-Fi та розетки біля столів</span></li>
+    <li><b>Кава з собою</b><span>Власна чашка: знижка 10 грн</span></li>
+  </ul>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="about__media reveal">
+        <img src="img/about.webp" alt="Чашка капучино з лате-артом у руці бариста" loading="lazy">
+        <img src="img/about2.webp" alt="Бариста заварює каву біля стійки" loading="lazy">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">Про нас</p>
+        <h2>Маленька кав’ярня з великою повагою до зерна</h2>
+        <p>Grain почалася з простої ідеї: добра кава не потребує складних слів. Ми обираємо зерно з конкретних ферм, обсмажуємо його так, щоб зберегти смак регіону, і чесно розповідаємо, що у вашій чашці.</p>
+        <p>У залі тепле світло, дерев’яні столи, розетки біля кожного місця та тиха музика. Тут зручно працювати, читати або просто нікуди не поспішати.</p>
+        <dl class="facts">
+          <div><dt>5</dt><dd>країн походження зерна</dd></div>
+          <div><dt>7</dt><dd>днів максимум від обсмаження</dd></div>
+          <div><dt>32</dt><dd>місця в залі та на терасі</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sand" id="menu">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Меню</p>
+        <h2>Що вам приготувати?</h2>
+        <p>Рослинне молоко (вівсяне, мигдальне, кокосове) +25 грн.</p>
+      </div>
+      <nav class="cats" aria-label="Розділи меню">
+        <a href="#coffee">Кава</a>
+        <a href="#cold">Фільтр і напої</a>
+        <a href="#food">Випічка й десерти</a>
+      </nav>
+
+      <div class="cat" id="coffee">
+        <h3 class="cat__title">Кава</h3>
+        <ul class="cards">
+          <li class="item"><img src="img/m-espresso.webp" alt="Еспресо" loading="lazy"><div><h4>Еспресо</h4><p>Щільний, з нотами темного шоколаду</p><footer><span>30 мл</span><b>55 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-americano.webp" alt="Американо" loading="lazy"><div><h4>Американо</h4><p>Подвійний еспресо та гаряча вода</p><footer><span>250 мл</span><b>60 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-cappuccino.webp" alt="Капучино" loading="lazy"><div><h4>Капучино</h4><p>Еспресо й оксамитова молочна піна</p><footer><span>220 мл</span><b>85 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-flatwhite.webp" alt="Флет вайт" loading="lazy"><div><h4>Флет вайт</h4><p>Подвійний ристрето, мало піни, багато смаку</p><footer><span>180 мл</span><b>95 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-latte.webp" alt="Лате" loading="lazy"><div><h4>Лате</h4><p>М’який і молочний, з ноткою карамелі</p><footer><span>300 мл</span><b>95 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-mocha.webp" alt="Мокко" loading="lazy"><div><h4>Мокко</h4><p>Еспресо, молоко та темний шоколад</p><footer><span>300 мл</span><b>115 грн</b></footer></div></li>
+        </ul>
+      </div>
+
+      <div class="cat" id="cold">
+        <h3 class="cat__title">Фільтр і напої</h3>
+        <ul class="cards">
+          <li class="item"><img src="img/m-v60.webp" alt="Пуровер V60" loading="lazy"><div><h4>Пуровер V60</h4><p>Ефіопія або Кенія на вибір</p><footer><span>250 мл</span><b>130 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-filter.webp" alt="Фільтр-кава в кемексі" loading="lazy"><div><h4>Фільтр дня</h4><p>Запитайте бариста, що заварили сьогодні</p><footer><span>250 мл</span><b>75 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-coldbrew.webp" alt="Колд брю з льодом" loading="lazy"><div><h4>Колд брю</h4><p>18 годин холодного настоювання</p><footer><span>300 мл</span><b>110 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-frappe.webp" alt="Фрапе з молочною піною" loading="lazy"><div><h4>Фрапе</h4><p>Холодна кава, лід і густа піна</p><footer><span>350 мл</span><b>120 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-lemonade.webp" alt="Ягідний лимонад" loading="lazy"><div><h4>Лимонад ягідний</h4><p>Домашній, без барвників</p><footer><span>400 мл</span><b>95 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-cocoa.webp" alt="Какао з малюнком на піні" loading="lazy"><div><h4>Какао</h4><p>На справжньому шоколаді, без порошку</p><footer><span>250 мл</span><b>90 грн</b></footer></div></li>
+        </ul>
+      </div>
+
+      <div class="cat" id="food">
+        <h3 class="cat__title">Випічка й десерти</h3>
+        <ul class="cards">
+          <li class="item"><img src="img/m-croissant.webp" alt="Круасани з джемом" loading="lazy"><div><h4>Круасан класичний</h4><p>На вершковому маслі, з джемом</p><footer><span>90 г</span><b>85 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-almond.webp" alt="Круасан з мигдалем" loading="lazy"><div><h4>Круасан з мигдалем</h4><p>Мигдальний крем і пелюстки горіха</p><footer><span>120 г</span><b>115 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-cinnabon.webp" alt="Синабон" loading="lazy"><div><h4>Синабон</h4><p>Кориця та карамель, подаємо теплим</p><footer><span>130 г</span><b>95 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-cheesecake.webp" alt="Чизкейк з ягодами" loading="lazy"><div><h4>Чизкейк</h4><p>Ніжний, з ягодами та шоколадом</p><footer><span>140 г</span><b>140 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-brownie.webp" alt="Брауні з пеканом" loading="lazy"><div><h4>Брауні</h4><p>Темний шоколад і горіх пекан</p><footer><span>100 г</span><b>100 грн</b></footer></div></li>
+          <li class="item"><img src="img/m-syrniki.webp" alt="Сирники зі сметаною" loading="lazy"><div><h4>Сирники</h4><p>Зі сметаною, подаємо до 12:00</p><footer><span>200 г</span><b>160 грн</b></footer></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="process">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Від зерна до чашки</p>
+        <h2>Як ми готуємо каву</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><img src="img/p-roast.webp" alt="Зерно висипається з обсмажувальної машини" loading="lazy"><span>01</span><h3>Обсмажуємо</h3><p>Невеликими партіями, щоб зберегти смак кожного регіону.</p></li>
+        <li class="reveal"><img src="img/p-grind.webp" alt="Кавомолка із зерном" loading="lazy"><span>02</span><h3>Мелемо</h3><p>Тільки перед приготуванням, окремо під кожен спосіб.</p></li>
+        <li class="reveal"><img src="img/p-brew.webp" alt="Бариста заварює каву через фільтр" loading="lazy"><span>03</span><h3>Заварюємо</h3><p>Зважуємо зерно й воду та стежимо за часом.</p></li>
+        <li class="reveal"><img src="img/p-cup.webp" alt="Молоко наливають у чашку з кавою" loading="lazy"><span>04</span><h3>Подаємо</h3><p>Розповідаємо, звідки зерно і які ноти шукати.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Галерея</p>
+        <h2>Один день у Grain</h2>
+        <p>Натисніть на фото, щоб роздивитися ближче.</p>
+      </div>
+      <div class="gallery reveal">
+        <button type="button" class="g g--wide"><img src="img/g1.webp" alt="Зала з цегляною стіною та довгим дерев’яним столом" loading="lazy"></button>
+        <button type="button" class="g"><img src="img/g2.webp" alt="Капучино з лате-артом у коричневій чашці, вигляд зверху" loading="lazy"></button>
+        <button type="button" class="g"><img src="img/g6.webp" alt="Чизкейк із відрізаним шматком" loading="lazy"></button>
+        <button type="button" class="g"><img src="img/g4.webp" alt="Місця біля вікна з жалюзі" loading="lazy"></button>
+        <button type="button" class="g"><img src="img/g3.webp" alt="Бариста працює за еспресо-машиною" loading="lazy"></button>
+        <button type="button" class="g g--wide"><img src="img/g5.webp" alt="Кава, вода та пончик на круглому дерев’яному столі" loading="lazy"></button>
+        <button type="button" class="g g--wide"><img src="img/g8.webp" alt="Світла зала з арочними вікнами та шкіряними диванами" loading="lazy"></button>
+        <button type="button" class="g g--wide"><img src="img/g7.webp" alt="Круасан і кавовий напій на чорних тарілках" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--beans" id="reviews">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Відгуки</p>
+        <h2>Що кажуть гості</h2>
+      </div>
+      <div class="reviews">
+        <figure class="review reveal">
+          <div class="stars" role="img" aria-label="Оцінка 5 з 5">★★★★★</div>
+          <blockquote>Нарешті місце, де пуровер не кислить і тобі спокійно пояснюють різницю між зерном. Тепер заходжу щоп’ятниці.</blockquote>
+          <figcaption>Олена К.</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="stars" role="img" aria-label="Оцінка 5 з 5">★★★★★</div>
+          <blockquote>Працюю тут із ноутбуком: є розетки, тихо й ніхто не підганяє. Круасан з мигдалем — окрема любов.</blockquote>
+          <figcaption>Максим Д.</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="stars" role="img" aria-label="Оцінка 5 з 5">★★★★★</div>
+          <blockquote>Бронювали столик на день народження подруги. Зустріли тепло, а чизкейк зі свічкою був приємним сюрпризом.</blockquote>
+          <figcaption>Ірина С.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="booking">
+    <div class="wrap booking">
+      <div class="reveal">
+        <p class="eyebrow">Бронювання</p>
+        <h2>Столик чекатиме на вас</h2>
+        <p>Залиште заявку, і ми передзвонимо, щоб підтвердити бронь. Тримаємо столик 15 хвилин після вказаного часу.</p>
+        <p>Компанія понад 8 людей? Зателефонуйте: <a href="tel:+380000001234">+38 (000) 000-12-34</a></p>
+        <img class="booking__photo" src="img/book.webp" alt="" loading="lazy">
+      </div>
+
+      <div class="card reveal">
+        <form id="form" novalidate>
+          <div class="field">
+            <label for="name">Ім’я</label>
+            <input id="name" name="name" autocomplete="name" required aria-describedby="name-err">
+            <small class="err" id="name-err"></small>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+38 (0__) ___-__-__" required aria-describedby="phone-err">
+            <small class="err" id="phone-err"></small>
+          </div>
+          <div class="field">
+            <label for="date">Дата</label>
+            <input id="date" name="date" type="date" required aria-describedby="date-err">
+            <small class="err" id="date-err"></small>
+          </div>
+          <div class="field">
+            <label for="time">Час</label>
+            <select id="time" name="time" required aria-describedby="time-err"><option value="">Оберіть</option></select>
+            <small class="err" id="time-err"></small>
+          </div>
+          <div class="field field--full">
+            <label for="guests">Кількість гостей</label>
+            <select id="guests" name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="comment">Побажання <span>(необов’язково)</span></label>
+            <textarea id="comment" name="comment" rows="3" maxlength="300" placeholder="Столик біля вікна, дитяче крісло…"></textarea>
+          </div>
+          <button class="btn field--full" type="submit">Забронювати столик</button>
+          <p class="note field--full">Це демо-форма: дані нікуди не надсилаються і не зберігаються.</p>
+        </form>
+        <div class="success" id="success" role="status" tabindex="-1" hidden>
+          <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="2" width="48" height="48"/><path d="M14 27l8 8 17-18"/></svg>
+          <h3>Дякуємо!</h3>
+          <p id="successText"></p>
+          <button class="btn btn--ghost" type="button" id="again">Нова бронь</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sand" id="faq">
+    <div class="wrap faq">
+      <div class="reveal">
+        <p class="eyebrow">Запитання</p>
+        <h2>Часто питають</h2>
+      </div>
+      <div class="reveal">
+        <details><summary>Чи можна прийти з твариною?</summary><p>Так, невеликі собаки на повідку — бажані гості. Воду для них поставимо.</p></details>
+        <details><summary>Чи продаєте ви зерно додому?</summary><p>Так, пачки по 250 г і 1 кг. За бажанням змелемо під ваш спосіб приготування.</p></details>
+        <details><summary>Чи працюєте під час відключень світла?</summary><p>Так, у нас є резервне живлення для кавомашини, світла та інтернету.</p></details>
+        <details><summary>Як можна оплатити?</summary><p>Карткою, телефоном або готівкою.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contacts">
+    <div class="wrap contacts">
+      <div class="reveal">
+        <p class="eyebrow">Контакти</p>
+        <h2>Завітайте до нас</h2>
+        <address>
+          <h3>Адреса</h3>
+          <p>м. Дніпро, вул. Кавових Зерен, 7</p>
+          <h3>Зв’язок</h3>
+          <p><a href="tel:+380000001234">+38 (000) 000-12-34</a><br><a href="mailto:hello@grain.example">hello@grain.example</a></p>
+        </address>
+        <h3>Години роботи</h3>
+        <table class="hours">
+          <tr><th scope="row">Понеділок — п’ятниця</th><td>08:00 — 21:00</td></tr>
+          <tr><th scope="row">Субота — неділя</th><td>08:00 — 21:00</td></tr>
+        </table>
+      </div>
+      <figure class="map reveal">
+        <svg viewBox="0 0 600 480" role="img" aria-label="Умовна схема: кав’ярня Grain на вулиці Кавових Зерен, поруч із парком та набережною" preserveAspectRatio="xMidYMid slice">
+          <rect width="600" height="480" fill="#E4D8C6"/>
+          <path d="M-20 420L150 385L330 425L620 345V500H-20Z" fill="#B9CFD1"/>
+          <rect x="40" y="40" width="150" height="110" fill="#C3CCA8"/>
+          <g stroke="#FBF7F0" fill="none">
+            <path d="M-20 190H620" stroke-width="26"/>
+            <path d="M220 -20V395" stroke-width="20"/>
+            <path d="M430 -20V395" stroke-width="14"/>
+            <path d="M-20 290H620" stroke-width="12"/>
+            <path d="M-20 90H220M220 70H620" stroke-width="10"/>
+            <path d="M-20 405L150 370L330 410L620 330" stroke-width="14"/>
+            <path d="M110 190V378M325 -20V290M525 70V355" stroke-width="8"/>
+          </g>
+          <g fill="#D3C2A9">
+            <rect x="242" y="96" width="62" height="74"/><rect x="346" y="96" width="64" height="74"/><rect x="450" y="96" width="56" height="74"/>
+            <rect x="130" y="212" width="70" height="60"/><rect x="346" y="212" width="64" height="60"/><rect x="450" y="212" width="56" height="60"/>
+            <rect x="20" y="212" width="70" height="60"/><rect x="242" y="306" width="90" height="50"/>
+          </g>
+          <g font-family="Manrope, sans-serif" font-size="19" font-weight="600" fill="#6F5B4C">
+            <text x="20" y="196">вул. Кавових Зерен</text>
+            <text x="70" y="100" fill="#4F5A35">Парк</text>
+            <text x="262" y="458" fill="#3F6166">Набережна</text>
+          </g>
+          <g transform="translate(276 190)">
+            <path d="M-26-70H26V-18H9L0-2L-9-18H-26Z" fill="#A04C28"/>
+            <text y="-35" text-anchor="middle" font-family="'Playfair Display', serif" font-size="30" font-weight="700" fill="#FFF8F0">G</text>
+          </g>
+        </svg>
+        <figcaption>Умовна схема проїзду</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div>
+      <a class="logo" href="#top">GRAIN</a>
+      <p>Specialty-кав’ярня у Дніпрі. Щодня 08:00–21:00.</p>
+    </div>
+    <div>
+      <h3>Розділи</h3>
+      <a href="#menu">Меню</a><a href="#booking">Бронювання</a><a href="#contacts">Контакти</a>
+    </div>
+    <div>
+      <h3>Зв’язок</h3>
+      <a href="tel:+380000001234">+38 (000) 000-12-34</a><a href="mailto:hello@grain.example">hello@grain.example</a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>Демонстраційний проєкт для портфоліо. Кав’ярня, адреса, контакти й відгуки вигадані.</p>
+    <a href="credits.html">Автори фото</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Перегляд фото">
+  <img id="lbImg" src="img/g1.webp" alt="">
+  <button type="button" class="lb lb--close" id="lbClose" aria-label="Закрити">×</button>
+  <button type="button" class="lb lb--prev" id="lbPrev" aria-label="Попереднє фото">‹</button>
+  <button type="button" class="lb lb--next" id="lbNext" aria-label="Наступне фото">›</button>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
