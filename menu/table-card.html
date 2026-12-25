@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Табличка на стіл</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; font-family: 'Manrope', sans-serif; background: #999; }
+  .sheet { width: 210mm; height: 297mm; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; background: #fff; margin: 0 auto; overflow: hidden; }
+  @media print { body { background: #fff; } }
+  .card { display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; border: .2mm dashed #999; padding: 6mm; background: var(--bg); color: var(--text); }
+  .card h1 { font-family: 'Playfair Display', serif; font-size: 30pt; letter-spacing: .22em; padding-left: .22em; margin-top: 4mm; }
+  .card .tag { font-size: 9pt; }
+  .qr { width: 66mm; height: 66mm; background: #fff; }
+  .qr svg { width: 100%; height: 100%; display: block; }
+  .call { font-family: 'Playfair Display', serif; font-size: 17pt; font-weight: 600; line-height: 1.25; }
+  .wifi { width: 100%; font-size: 9pt; border-top: .4mm solid var(--accent); padding-top: 3mm; }
+</style>
+</head>
+<body>
+<div class="sheet" id="sheet"></div>
+<script src="config.js"></script>
+<script src="qr.js"></script>
+<script>
+  var C = window.CONFIG, root = document.documentElement.style;
+  root.setProperty('--bg', C.colors.bg); root.setProperty('--text', C.colors.text); root.setProperty('--accent', C.colors.accent);
+  for (var i = 0; i < 4; i++) {
+    var card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = '<div><h1></h1><p class="tag"></p></div><div class="qr"></div><p class="call">Скануй,<br>щоб відкрити меню</p><p class="wifi"></p>';
+    card.querySelector('h1').textContent = C.name;
+    card.querySelector('.tag').textContent = C.tagline;
+    card.querySelector('.qr').innerHTML = QR.svg(C.url, C.colors.text);
+    card.querySelector('.wifi').textContent = C.wifiPassword ? 'Wi-Fi: ' + C.wifiName + ' · пароль: ' + C.wifiPassword : C.address;
+    document.getElementById('sheet').appendChild(card);
+  }
+</script>
+</body>
+</html>

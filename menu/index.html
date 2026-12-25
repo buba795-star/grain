@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Меню</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1 id="name"></h1>
+  <p id="tagline"></p>
+  <p class="top__hours" id="hours"></p>
+</header>
+<nav class="cats" id="cats" aria-label="Розділи меню"></nav>
+<main id="menu"><p class="loading">Завантажуємо меню…</p></main>
+<p class="note" id="note"></p>
+<footer class="foot">
+  <section class="wifi" id="wifi">
+    <h2>Wi-Fi</h2>
+    <p>Мережа: <b id="wifiName"></b></p>
+    <p>Пароль: <b id="wifiPassword"></b></p>
+    <button type="button" id="copy">Скопіювати пароль</button>
+  </section>
+  <section>
+    <h2>Контакти</h2>
+    <p id="address"></p>
+    <p><a id="phone"></a></p>
+    <p id="instagram"></p>
+  </section>
+  <p class="foot__small"><span id="footer"></span> <a href="credits.html">Автори фото</a></p>
+</footer>
+<noscript><p class="loading">Увімкніть JavaScript, щоб побачити меню.</p></noscript>
+<script src="config.js"></script>
+<script src="menu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
